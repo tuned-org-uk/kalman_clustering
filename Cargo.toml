@@ -30,7 +30,7 @@ env_logger = "0.11.9"
 log = "0.4.29"
 rayon = "1.11.0"
 
-burn = { version = "0.20.1", default-features = false, features = ["std", "train"] }
+burn = { version = "0.21.0", default-features = false, features = ["std", "train"] }
 burn-ndarray = { version = "0.20.1", optional = true }
 burn-wgpu = { version = "0.20.1", optional = true }
 burn-cuda = { version = "0.20.1", optional = true }
